@@ -1,21 +1,12 @@
 fun main() {
+    val sniffy = Cat ("Sniffy",5,7)
 
-    val Flathead = Cat("Flathead", 7, 10)//matt
-    val Cupra = Cat("Cupra" , 2 , 7)//matt
-    val binnie = Cat("Binnie", 10, 10)
-    val clyde = Cat("Clyde", 5, 5)
 
-    Flathead.eat()
-    Flathead.eat()
+      println(if(sniffy.walk(2)) "Successfully walked" else "Failed to walk")
+      println(sniffy)
 
-    Cupra.walk()
-    Cupra.walk()
-    Cupra.walk()
-    Cupra.walk()
+     println(if(sniffy.eat(10))"Successfully eaten" else "im full")
+     println(sniffy)
 
-    clyde.walk()
 
-    println(binnie)
-    println(clyde)
-    println(Cupra)
 }
