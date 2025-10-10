@@ -1,4 +1,4 @@
-class Cat (private val name: String, private var age: Int, weightIn: Int) {
+class Cat (private val name: String, private var age: Int, amount: Int) {
 
 
     var weight = 0
@@ -9,7 +9,7 @@ class Cat (private val name: String, private var age: Int, weightIn: Int) {
         }
 
     init{
-        weight = weightIn
+        weight = amount
     }
 
     public fun walk(distance: Int) : Boolean
@@ -21,10 +21,10 @@ class Cat (private val name: String, private var age: Int, weightIn: Int) {
         return false
     }
 
-    public fun eat(weightIn: Int) : Boolean
+    public fun eat(amount: Int) : Boolean
     {
-        if (weight + weightIn <= 20){
-            weight += weightIn
+        if (weight + amount <= 20){
+            weight += amount
             return true
         }
         return false
